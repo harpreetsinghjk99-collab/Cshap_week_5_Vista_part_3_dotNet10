@@ -15,7 +15,7 @@ namespace Vista.Api.Data.Migrations
         protected override void BuildModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
-            modelBuilder.HasAnnotation("ProductVersion", "6.0.22");
+            modelBuilder.HasAnnotation("ProductVersion", "10.0.15");
 
             modelBuilder.Entity("Vista.Api.Data.Category", b =>
                 {
@@ -86,223 +86,223 @@ namespace Vista.Api.Data.Migrations
                         new
                         {
                             SessionId = 1,
-                            SessionDate = new DateTime(2024, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 2,
-                            SessionDate = new DateTime(2024, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 3,
-                            SessionDate = new DateTime(2024, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 4,
-                            SessionDate = new DateTime(2024, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 5,
                             BookingReference = "TST-99",
-                            SessionDate = new DateTime(2024, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 6,
-                            SessionDate = new DateTime(2024, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 7,
-                            SessionDate = new DateTime(2024, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 8,
-                            SessionDate = new DateTime(2024, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 9,
-                            SessionDate = new DateTime(2024, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 10,
-                            SessionDate = new DateTime(2024, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 1
                         },
                         new
                         {
                             SessionId = 11,
-                            SessionDate = new DateTime(2024, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 12,
-                            SessionDate = new DateTime(2024, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 13,
-                            SessionDate = new DateTime(2024, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 14,
-                            SessionDate = new DateTime(2024, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 15,
-                            SessionDate = new DateTime(2024, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 16,
                             BookingReference = "TST-98",
-                            SessionDate = new DateTime(2024, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 17,
                             BookingReference = "TST-97",
-                            SessionDate = new DateTime(2024, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 18,
-                            SessionDate = new DateTime(2024, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 19,
-                            SessionDate = new DateTime(2024, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 20,
-                            SessionDate = new DateTime(2024, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 2
                         },
                         new
                         {
                             SessionId = 21,
-                            SessionDate = new DateTime(2024, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 22,
-                            SessionDate = new DateTime(2024, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 23,
-                            SessionDate = new DateTime(2024, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 24,
                             BookingReference = "TST-96",
-                            SessionDate = new DateTime(2024, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 25,
-                            SessionDate = new DateTime(2024, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 26,
-                            SessionDate = new DateTime(2024, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 27,
-                            SessionDate = new DateTime(2024, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 28,
-                            SessionDate = new DateTime(2024, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 29,
-                            SessionDate = new DateTime(2024, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 30,
                             BookingReference = "TST-94",
-                            SessionDate = new DateTime(2024, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 3
                         },
                         new
                         {
                             SessionId = 31,
-                            SessionDate = new DateTime(2024, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 4
                         },
                         new
                         {
                             SessionId = 32,
-                            SessionDate = new DateTime(2024, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 4
                         },
                         new
                         {
                             SessionId = 33,
                             BookingReference = "TST-95",
-                            SessionDate = new DateTime(2024, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 4
                         },
                         new
                         {
                             SessionId = 34,
-                            SessionDate = new DateTime(2024, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 4
                         },
                         new
                         {
                             SessionId = 35,
-                            SessionDate = new DateTime(2024, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 4
                         },
                         new
                         {
                             SessionId = 36,
-                            SessionDate = new DateTime(2024, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            SessionDate = new DateTime(2023, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             TrainerId = 4
                         });
                 });

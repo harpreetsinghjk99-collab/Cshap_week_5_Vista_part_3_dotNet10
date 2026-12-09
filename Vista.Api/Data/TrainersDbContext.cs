@@ -1,4 +1,4 @@
-﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 
 namespace Vista.Api.Data
 {
@@ -24,7 +24,7 @@ namespace Vista.Api.Data
         {
             var folder = Environment.SpecialFolder.MyDocuments;
             var path = Environment.GetFolderPath(folder);
-            DbPath = Path.Join(path, "vista.trainers.db");
+            DbPath = Path.Join(path, "vista.trainers.api.net10.db");
         }
 
         // OnConfiguring to specify that the SQLite database engine will be used
@@ -89,45 +89,45 @@ namespace Vista.Api.Data
             );
 
             builder.Entity<Session>().HasData(
-                new Session { SessionId = 1, TrainerId = 1, SessionDate = new DateTime(2024, 1, 11) },
-                new Session { SessionId = 2, TrainerId = 1, SessionDate = new DateTime(2024, 1, 12) },
-                new Session { SessionId = 3, TrainerId = 1, SessionDate = new DateTime(2024, 1, 13) },
-                new Session { SessionId = 4, TrainerId = 1, SessionDate = new DateTime(2024, 1, 14) },
-                new Session { SessionId = 5, TrainerId = 1, SessionDate = new DateTime(2024, 1, 15), BookingReference = "TST-99" },
-                new Session { SessionId = 6, TrainerId = 1, SessionDate = new DateTime(2024, 1, 18) },
-                new Session { SessionId = 7, TrainerId = 1, SessionDate = new DateTime(2024, 1, 19) },
-                new Session { SessionId = 8, TrainerId = 1, SessionDate = new DateTime(2024, 1, 20) },
-                new Session { SessionId = 9, TrainerId = 1, SessionDate = new DateTime(2024, 1, 21) },
-                new Session { SessionId = 10, TrainerId = 1, SessionDate = new DateTime(2024, 1, 22) },
+                new Session { SessionId = 1, TrainerId = 1, SessionDate = new DateTime(2023, 1, 10) },
+                new Session { SessionId = 2, TrainerId = 1, SessionDate = new DateTime(2023, 1, 11) },
+                new Session { SessionId = 3, TrainerId = 1, SessionDate = new DateTime(2023, 1, 12) },
+                new Session { SessionId = 4, TrainerId = 1, SessionDate = new DateTime(2023, 1, 13) },
+                new Session { SessionId = 5, TrainerId = 1, SessionDate = new DateTime(2023, 1, 14), BookingReference = "TST-99" },
+                new Session { SessionId = 6, TrainerId = 1, SessionDate = new DateTime(2023, 1, 17) },
+                new Session { SessionId = 7, TrainerId = 1, SessionDate = new DateTime(2023, 1, 18) },
+                new Session { SessionId = 8, TrainerId = 1, SessionDate = new DateTime(2023, 1, 19) },
+                new Session { SessionId = 9, TrainerId = 1, SessionDate = new DateTime(2023, 1, 20) },
+                new Session { SessionId = 10, TrainerId = 1, SessionDate = new DateTime(2023, 1, 21) },
 
-                new Session { SessionId = 11, TrainerId = 2, SessionDate = new DateTime(2024, 1, 11) },
-                new Session { SessionId = 12, TrainerId = 2, SessionDate = new DateTime(2024, 1, 12) },
-                new Session { SessionId = 13, TrainerId = 2, SessionDate = new DateTime(2024, 1, 13) },
-                new Session { SessionId = 14, TrainerId = 2, SessionDate = new DateTime(2024, 1, 14) },
-                new Session { SessionId = 15, TrainerId = 2, SessionDate = new DateTime(2024, 1, 15) },
-                new Session { SessionId = 16, TrainerId = 2, SessionDate = new DateTime(2024, 1, 18), BookingReference = "TST-98" },
-                new Session { SessionId = 17, TrainerId = 2, SessionDate = new DateTime(2024, 1, 19), BookingReference = "TST-97" },
-                new Session { SessionId = 18, TrainerId = 2, SessionDate = new DateTime(2024, 1, 20) },
-                new Session { SessionId = 19, TrainerId = 2, SessionDate = new DateTime(2024, 1, 21) },
-                new Session { SessionId = 20, TrainerId = 2, SessionDate = new DateTime(2024, 1, 22) },
+                new Session { SessionId = 11, TrainerId = 2, SessionDate = new DateTime(2023, 1, 10) },
+                new Session { SessionId = 12, TrainerId = 2, SessionDate = new DateTime(2023, 1, 11) },
+                new Session { SessionId = 13, TrainerId = 2, SessionDate = new DateTime(2023, 1, 12) },
+                new Session { SessionId = 14, TrainerId = 2, SessionDate = new DateTime(2023, 1, 13) },
+                new Session { SessionId = 15, TrainerId = 2, SessionDate = new DateTime(2023, 1, 14) },
+                new Session { SessionId = 16, TrainerId = 2, SessionDate = new DateTime(2023, 1, 17), BookingReference = "TST-98" },
+                new Session { SessionId = 17, TrainerId = 2, SessionDate = new DateTime(2023, 1, 18), BookingReference = "TST-97" },
+                new Session { SessionId = 18, TrainerId = 2, SessionDate = new DateTime(2023, 1, 19) },
+                new Session { SessionId = 19, TrainerId = 2, SessionDate = new DateTime(2023, 1, 20) },
+                new Session { SessionId = 20, TrainerId = 2, SessionDate = new DateTime(2023, 1, 21) },
 
-                new Session { SessionId = 21, TrainerId = 3, SessionDate = new DateTime(2024, 1, 11) },
-                new Session { SessionId = 22, TrainerId = 3, SessionDate = new DateTime(2024, 1, 12) },
-                new Session { SessionId = 23, TrainerId = 3, SessionDate = new DateTime(2024, 1, 13) },
-                new Session { SessionId = 24, TrainerId = 3, SessionDate = new DateTime(2024, 1, 14), BookingReference = "TST-96" },
-                new Session { SessionId = 25, TrainerId = 3, SessionDate = new DateTime(2024, 1, 15) },
-                new Session { SessionId = 26, TrainerId = 3, SessionDate = new DateTime(2024, 1, 18) },
-                new Session { SessionId = 27, TrainerId = 3, SessionDate = new DateTime(2024, 1, 19) },
-                new Session { SessionId = 28, TrainerId = 3, SessionDate = new DateTime(2024, 1, 20) },
-                new Session { SessionId = 29, TrainerId = 3, SessionDate = new DateTime(2024, 1, 21) },
-                new Session { SessionId = 30, TrainerId = 3, SessionDate = new DateTime(2024, 1, 22), BookingReference = "TST-94" },
+                new Session { SessionId = 21, TrainerId = 3, SessionDate = new DateTime(2023, 1, 10) },
+                new Session { SessionId = 22, TrainerId = 3, SessionDate = new DateTime(2023, 1, 11) },
+                new Session { SessionId = 23, TrainerId = 3, SessionDate = new DateTime(2023, 1, 12) },
+                new Session { SessionId = 24, TrainerId = 3, SessionDate = new DateTime(2023, 1, 13), BookingReference = "TST-96" },
+                new Session { SessionId = 25, TrainerId = 3, SessionDate = new DateTime(2023, 1, 14) },
+                new Session { SessionId = 26, TrainerId = 3, SessionDate = new DateTime(2023, 1, 17) },
+                new Session { SessionId = 27, TrainerId = 3, SessionDate = new DateTime(2023, 1, 18) },
+                new Session { SessionId = 28, TrainerId = 3, SessionDate = new DateTime(2023, 1, 19) },
+                new Session { SessionId = 29, TrainerId = 3, SessionDate = new DateTime(2023, 1, 20) },
+                new Session { SessionId = 30, TrainerId = 3, SessionDate = new DateTime(2023, 1, 21), BookingReference = "TST-94" },
 
-                new Session { SessionId = 31, TrainerId = 4, SessionDate = new DateTime(2024, 1, 12) },
-                new Session { SessionId = 32, TrainerId = 4, SessionDate = new DateTime(2024, 1, 13) },
-                new Session { SessionId = 33, TrainerId = 4, SessionDate = new DateTime(2024, 1, 14), BookingReference = "TST-95" },
-                new Session { SessionId = 34, TrainerId = 4, SessionDate = new DateTime(2024, 1, 19) },
-                new Session { SessionId = 35, TrainerId = 4, SessionDate = new DateTime(2024, 1, 20) },
-                new Session { SessionId = 36, TrainerId = 4, SessionDate = new DateTime(2024, 1, 21) }
+                new Session { SessionId = 31, TrainerId = 4, SessionDate = new DateTime(2023, 1, 11) },
+                new Session { SessionId = 32, TrainerId = 4, SessionDate = new DateTime(2023, 1, 12) },
+                new Session { SessionId = 33, TrainerId = 4, SessionDate = new DateTime(2023, 1, 13), BookingReference = "TST-95" },
+                new Session { SessionId = 34, TrainerId = 4, SessionDate = new DateTime(2023, 1, 18) },
+                new Session { SessionId = 35, TrainerId = 4, SessionDate = new DateTime(2023, 1, 19) },
+                new Session { SessionId = 36, TrainerId = 4, SessionDate = new DateTime(2023, 1, 20) }
 
             );
 

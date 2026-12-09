@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 
 namespace Vista.Api.Data
 {
@@ -14,7 +14,7 @@ namespace Vista.Api.Data
         [MaxLength(30)]
         public string CategoryName { get; set; } = null!;
 
-        public List<TrainerCategory>? TrainerCategories { get; set; }
+        public List<TrainerCategory> TrainerCategories { get; set; } = new();
 
     }
 }
