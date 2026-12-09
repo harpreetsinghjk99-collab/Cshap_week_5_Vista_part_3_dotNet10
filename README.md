@@ -43,4 +43,4 @@ dotnet run --project Vista.Api --launch-profile Vista.Api
 | Book | `PUT /api/Sessions/BookSession/3` with `{"sessionId":3,"sessionDate":"2023-01-12"}` | `200 OK` with booking details and a UUID. Repeating the request gives `400`. |
 | Cancel | `PUT /api/Sessions/CancelSession?id=3&bookingReference=<returned UUID>` | `200 OK` with an empty response body. |
 
-The project pins the worksheet's package versions. NuGet audit may report advisories for transitive dependencies from those versions.
+The project keeps the worksheet's package versions. It also pins patched versions of `Microsoft.OpenApi`, `NuGet.Packaging`, and `NuGet.Protocol` because the older transitive versions trigger NuGet advisory warnings that can stop Visual Studio's Package Manager Console.
