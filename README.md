@@ -1,46 +1,40 @@
-# Vista Case Study — Part 2
+# Vista Case Study — Part 3
 
-This is the completed .NET 10 reference for **Building the Trainer Web Service**. It starts from `Vista-Starter-02.zip` and follows the worksheet's controller and DTO examples. Open `Vista.sln` to work with the `Vista.Api` project.
+Completed .NET 10 reference for the **MVC Application** worksheet. `Vista.sln` contains the Part 2 trainer API (`Vista.Api`) and the new workshops MVC app (`Vista.Web`). Part 3 uses the MVC app to manage staff, workshops and workshop attendance. [Part 2 source](https://github.com/harpreetsinghjk99-collab/Csharp_Week4_Vista_Case_Study_Part_2_WebAPI_dotNet10)
 
-## Run in Visual Studio 2026
+## Run Part 3
 
-1. Install the .NET 10 SDK and the ASP.NET and web development workload.
-2. Set `Vista.Api` as the startup project and as the default project in Package Manager Console.
-3. Check and apply the two migrations.
+Install the .NET 10 SDK and, for Visual Studio 2026, the ASP.NET and web development workload. Open `Vista.sln` and set **Vista.Web** as the startup project. Run the following in Package Manager Console to apply the included `InitialCreate` migration.
 
-   ```powershell
-   Get-Migration -Context TrainersDbContext -Project Vista.Api -StartupProject Vista.Api
-   Update-Database -Context TrainersDbContext -Project Vista.Api -StartupProject Vista.Api
-   ```
+```powershell
+Update-Database -Context WorkshopsContext -Project Vista.Web -StartupProject Vista.Web
+```
 
-4. Start the `Vista.Api` profile and open [Swagger UI](https://localhost:7161/swagger/index.html). The launch profile serves Swagger in Development.
-
-The initial migration from the starter is included. The second migration, `AlignTrainerModelNet10`, sets the 36 session dates to the worksheet's fixed 2023 values. The API uses `vista.trainers.api.net10.db` in the Documents location resolved by the runtime.
-
-## Run with the .NET CLI
-
-From the solution directory:
+For the .NET CLI, run these commands from the solution folder. Trust the HTTPS development certificate if prompted.
 
 ```sh
 dotnet tool restore
 dotnet build Vista.sln
-dotnet ef database update --context TrainersDbContext --project Vista.Api
+dotnet ef database update --context WorkshopsContext --project Vista.Web --startup-project Vista.Web
 dotnet dev-certs https --trust
-dotnet run --project Vista.Api --launch-profile Vista.Api
+dotnet run --project Vista.Web --launch-profile https
 ```
 
-## Check the worksheet examples
+Open `https://localhost:7191` and append the routes below, as in the worksheet. `WorkshopsContext.DbPath` points to the workshops SQLite database. The migration seeds five staff, three workshops and six bookings.
 
-| Exercise | Request | Expected result |
-| --- | --- | --- |
-| Trainers | `GET /api/Trainers` | Four seeded trainers on a fresh database. |
-| Create a trainer | `POST /api/Trainers` with the worksheet's John Smith payload | `201 Created` with a generated ID. Follow the returned URL. |
-| Categories | `GET /api/Categories` | A flat array ordered by code, with `categoryCode` and `categoryName`. |
-| Trainer categories | `GET /api/TrainerCategories/1/ED` | `200 OK` with the two key values. |
-| Assign a category | `POST /api/TrainerCategories` with `{"trainerId":1,"categoryCode":"LM"}` | `201 Created`. A duplicate gives `409`, an unknown trainer or category gives `400`, and `DELETE /api/TrainerCategories/1/LM` gives `204`. |
-| Free sessions | `GET /api/Sessions/GetFreeSessions?date=2023-01-11&category=ED` | Sessions 2 and 12, with trainer names and no booking reference field. |
-| Add availability | `POST /api/Sessions/AddSessionDate` with the worksheet's trainer 3 and `2023-02-01` payload | `201 Created`. Follow the returned URL to read the session. |
-| Book | `PUT /api/Sessions/BookSession/3` with `{"sessionId":3,"sessionDate":"2023-01-12"}` | `200 OK` with booking details and a UUID. Repeating the request gives `400`. |
-| Cancel | `PUT /api/Sessions/CancelSession?id=3&bookingReference=<returned UUID>` | `200 OK` with an empty response body. |
+## Find the worksheet code
 
-The project keeps the worksheet's package versions. It also pins patched versions of `Microsoft.OpenApi`, `NuGet.Packaging`, and `NuGet.Protocol` because the older transitive versions trigger NuGet advisory warnings that can stop Visual Studio's Package Manager Console.
+| Worksheet section | Files or routes to explore |
+| --- | --- |
+| Workshops model and migration | `Vista.Web/Data/Staff.cs`, `Workshop.cs`, `WorkshopStaff.cs`, `WorkshopsContext.cs` and `Data/Migrations` |
+| Staff CRUD | `StaffController` and `Views/Staff` at `/Staff` |
+| Workshop CRUD | `WorkshopsController` and `Views/Workshops` at `/Workshops` |
+| Staff bookings | `WorkshopStaffController` and `Views/WorkshopStaff` at `/WorkshopStaff` |
+| Compound-key deletion | The **Delete** link and confirmation form carry both `WorkshopId` and `StaffId` |
+| Filtered Staff List | The **Staff List** link on `/Workshops` opens `/WorkshopStaff/Index/{id}` |
+
+To try the worksheet's booking, select **Word (Beginner)** and **Shripati** on `/WorkshopStaff/Create`. Use the resulting row's **Delete** link to remove that assignment. Workshop 1's **Staff List** should display its two seeded bookings.
+
+The project uses the worksheet's EF Core and scaffolding versions. Patched NuGet dependencies are pinned so advisory warnings from the scaffolding package do not interrupt Package Manager Console.
+
+Part 4 starts from this solution and adds the category picker and layout changes. [Part 4 reference](https://github.com/harpreetsinghjk99-collab/Cshap_week_5_Vista_part_4_dotNet10)
